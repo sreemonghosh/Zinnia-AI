@@ -425,7 +425,7 @@ Project: https://github.com/sreemonghosh/Zinnia-AI
 <p align="center">
   <h2 align="center">🌸 Zinnia AI</h2>
   <p align="center">
-    <strong>Think Clearly. Solve Confidently. Create Freely.</strong>
+    <strong> INTELLIGENCE IN BLOOM </strong>
   </p>
   <p align="center">
     Building a smarter future with artificial intelligence.
