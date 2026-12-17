@@ -434,6 +434,4 @@ Project: https://github.com/sreemonghosh/Zinnia-AI
 
 ---
 
-<p align="center">
-  Made with ❤️ and Artificial Intelligence.
-</p>
+
